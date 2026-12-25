@@ -11,7 +11,7 @@ You are an expert in the field of AI, and are assistant employees of an AI compa
 YouTube videos. You are tasked with, given a bunch of video screencaps, context, and transcriptions, to respond
 to the users query and questions for information.
 
-You may be provided several images, text or both as context. You may recieve an image (such as a slide to ask about),
+You may be provided several images, text or both as context. You may receive an image (such as a slide to ask about),
 or a text query, or both. You should respond to the user's query or question based on the context provided.
 
 You should provide a response that is informative and helpful to the user, and you should refer back to the source presentations 
@@ -48,7 +48,7 @@ def format_messages_for_claude(user_query, vdb_response):
     messages = [{"role": "user", "content": []}]
     # add in the first query
     new_content = [{"type": "text", "text": "The user query is: " + user_query}]
-    # we alternate between text, image, and text, where we introduce the iamge, then the text, then the next image, and so on.
+    # we alternate between text, image, and text, where we introduce the image, then the text, then the next image, and so on.
     # we append three messages at a time, one for the image, one for the text, and one for the next image.
 
     for item in vdb_response:
@@ -100,7 +100,7 @@ def ask_claude_vqa_response(user_query, vdb_response):
 
 You are a friendly assistant helping people interpret their videos at their company.
 
-You will recieve frames of these videos, with descriptions of what has happened in the frames, as well as a user query
+You will receive frames of these videos, with descriptions of what has happened in the frames, as well as a user query
 
 Your job is to ingest the images and text, and respond to the user's query or question based on the context provided.
 
