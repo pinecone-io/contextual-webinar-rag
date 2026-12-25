@@ -1,5 +1,5 @@
-# this script take sthe output from preprocessing the video (transcript summary, frame caption pairs) and creates the high quality
-# contextual frame descriptions for our vector earch
+# this script takes the output from preprocessing the video (transcript summary, frame caption pairs) and creates the high quality
+# contextual frame descriptions for our vector search
 
 from claude_utils import (
     create_contextual_frame_description,
